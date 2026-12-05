@@ -4,14 +4,13 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Rampini | Desenvolvedor de Software</title>
-  <meta name="description" content="Portfólio de Rampini, desenvolvedor de software. Aplicações web, sistemas e automações com Python e JavaScript.">
+  <meta name="description" content="Portfólio de Rampini, desenvolvedor de software. Sites, aplicações web e automações com Python e JavaScript. Criador do Gambyte, site de análise de partidas de xadrez.">
   <meta name="author" content="Rampini">
-  <meta name="theme-color" content="#12141a">
+  <meta name="theme-color" content="#0e1014">
 
-  <!-- Open Graph: troque a URL pelo endereço real do site quando publicar -->
   <meta property="og:type" content="website">
   <meta property="og:title" content="Rampini | Desenvolvedor de Software">
-  <meta property="og:description" content="Aplicações web, sistemas e automações. Veja meus projetos.">
+  <meta property="og:description" content="Sites, aplicações web e automações. Veja meus projetos.">
   <meta property="og:image" content="https://fidamaa.github.io/assets/og-image.png">
   <meta property="og:url" content="https://fidamaa.github.io/">
   <meta property="og:locale" content="pt_BR">
@@ -21,8 +20,8 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=4">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=5">
 </head>
 <body>
   <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
@@ -48,89 +47,128 @@
     <section id="inicio" class="hero">
       <div class="container hero-inner">
         <div class="hero-text">
-          <h1>Rampini</h1>
-          <p class="hero-role">Desenvolvedor de Software</p>
-          <p class="hero-lead">Crio sites, pequenas aplicações web e automações em Python. Precisa apresentar seu negócio, organizar uma tarefa ou melhorar um sistema? Conheça meus projetos e vamos conversar sobre a sua ideia.</p>
+          <p class="hero-role">Rampini, desenvolvedor de software</p>
+          <h1>Crio sites, aplicações web e automações em Python</h1>
+          <p class="hero-lead">Precisa apresentar seu negócio, organizar uma tarefa ou melhorar um sistema? Veja o que já construí e vamos conversar sobre a sua ideia.</p>
           <div class="actions">
             <a class="btn btn-primary" href="#contato">Conversar sobre um projeto</a>
-            <a class="btn btn-ghost" href="https://github.com/fidamaa" target="_blank" rel="noopener noreferrer">GitHub</a>
             <a class="btn btn-ghost" href="#projetos">Ver projetos</a>
           </div>
         </div>
-        <!-- Foto opcional: coloque o arquivo em assets/images/foto-perfil.jpg. Se não existir, o bloco some sozinho. -->
-
+        <figure class="hero-visual">
+          <a class="window" href="https://gambyte.com.br" target="_blank" rel="noopener noreferrer">
+            <span class="window-bar" aria-hidden="true"><span class="dots"><i></i><i></i><i></i></span><span class="host">gambyte.com.br</span></span>
+            <img src="assets/images/projetos/gambyte-analise.webp" alt="Gambyte analisando a Partida da Ópera: precisão de 99,3% contra 76,5%, tabuleiro e classificação dos lances" width="1280" height="800" fetchpriority="high">
+          </a>
+          <figcaption>Gambyte, meu projeto principal, analisando uma partida</figcaption>
+        </figure>
       </div>
     </section>
 
-    <!-- PROJETOS: os cards são gerados a partir da lista em js/script.js -->
+    <!-- PROJETOS -->
     <section id="projetos" class="section" aria-labelledby="t-projetos">
       <div class="container">
         <h2 id="t-projetos">Projetos</h2>
-        <p class="section-lead">Uma seleção dos meus projetos, com demonstrações online para você conhecer.</p>
-        <div id="projects-grid" class="projects-grid"></div>
+        <p class="section-lead">Projetos próprios, no ar e abertos para qualquer pessoa usar.</p>
+
+        <article class="feature" aria-labelledby="t-gambyte">
+          <div class="feature-intro">
+            <p class="feature-meta"><a href="https://gambyte.com.br" target="_blank" rel="noopener noreferrer">gambyte.com.br</a></p>
+            <h3 id="t-gambyte">Gambyte</h3>
+            <p>Site de xadrez em português para analisar partidas, treinar e estudar. Fiz do começo ao fim: interface, motor rodando no navegador, contas e o plano pago. O Stockfish 18 roda no aparelho de quem usa, então a análise não depende de servidor.</p>
+            <ul class="chips" aria-label="Tecnologias utilizadas">
+              <li>JavaScript</li><li>Stockfish 18 (WebAssembly)</li><li>Supabase</li><li>Cloudflare</li>
+            </ul>
+            <div class="card-links">
+              <a href="https://gambyte.com.br" target="_blank" rel="noopener noreferrer">Abrir o Gambyte</a>
+              <a href="https://gambyte.com.br/gambyte-premium" target="_blank" rel="noopener noreferrer">Conhecer o Pro</a>
+            </div>
+          </div>
+          <dl class="feature-list">
+            <div><dt>Análise de partidas</dt><dd>Importa pelo usuário do Chess.com ou do Lichess, ou pelo PGN. Classifica cada lance, de brilhante a gafe, e calcula a precisão de cada lado.</dd></div>
+            <div><dt>Puzzles</dt><dd>Posições de partidas reais, com rating de 400 a 3000 que acompanha o seu desempenho.</dd></div>
+            <div><dt>Jogar contra o bot</dt><dd>Níveis do 100 ao 2600, com erros calibrados para cada nível.</dd></div>
+            <div><dt>Seu DNA</dt><dd>O perfil do jogador montado a partir das partidas do Chess.com e do Lichess: estilo, pontos fortes e o que treinar.</dd></div>
+            <div><dt>Aprender xadrez</dt><dd>Guias de tática, finais e aberturas, numa trilha do iniciante ao avançado.</dd></div>
+            <div><dt>Gambyte Pro</dt><dd>Análise mais profunda, painel completo de insights e relatório de estudo, com assinatura.</dd></div>
+          </dl>
+        </article>
+
+        <ul class="gallery" aria-label="Telas do Gambyte">
+          <li><a href="https://gambyte.com.br/puzzles" target="_blank" rel="noopener noreferrer"><span class="window"><img src="assets/images/projetos/gambyte-puzzles.webp" alt="Tela de Puzzles do Gambyte com o rating do jogador" width="960" height="600" loading="lazy"></span><span class="shot-label">Puzzles</span></a></li>
+          <li><a href="https://gambyte.com.br/jogar" target="_blank" rel="noopener noreferrer"><span class="window"><img src="assets/images/projetos/gambyte-jogar.webp" alt="Tela Jogar contra o bot com os níveis de 100 a 2600" width="960" height="600" loading="lazy"></span><span class="shot-label">Jogar contra o bot</span></a></li>
+          <li><a href="https://gambyte.com.br/dna" target="_blank" rel="noopener noreferrer"><span class="window"><img src="assets/images/projetos/gambyte-dna.webp" alt="Tela Seu DNA com o resumo do perfil do jogador" width="960" height="600" loading="lazy"></span><span class="shot-label">Seu DNA</span></a></li>
+          <li><a href="https://gambyte.com.br/aprender/" target="_blank" rel="noopener noreferrer"><span class="window"><img src="assets/images/projetos/gambyte-aprender.webp" alt="Trilha de estudo do Aprender xadrez" width="960" height="600" loading="lazy"></span><span class="shot-label">Aprender xadrez</span></a></li>
+        </ul>
+
+        <article class="card" aria-labelledby="t-pensai">
+          <a class="window" href="https://pensaienem.web.app" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+            <span class="window-bar"><span class="dots"><i></i><i></i><i></i></span><span class="host">pensaienem.web.app</span></span>
+            <img src="assets/images/projetos/pensai.png" alt="" width="640" height="400" loading="lazy">
+          </a>
+          <div class="card-body">
+            <h3 id="t-pensai">PENSAÍ</h3>
+            <p>Treino de Matemática do ENEM contra o relógio. São dez questões de Matemática Básica, Estatística e Geometria, com tempo limite por dificuldade e um ranking dos mais rápidos.</p>
+            <ul class="chips" aria-label="Tecnologias utilizadas"><li>JavaScript</li><li>HTML</li><li>CSS</li></ul>
+            <div class="card-links"><a href="https://pensaienem.web.app" target="_blank" rel="noopener noreferrer">Ver projeto</a></div>
+          </div>
+        </article>
       </div>
     </section>
 
     <!-- SOBRE -->
     <section id="sobre" class="section" aria-labelledby="t-sobre">
-      <div class="container prose">
+      <div class="container split">
         <h2 id="t-sobre">Sobre mim</h2>
-        <p>Sou estudante de Técnico em Desenvolvimento de Sistemas e já tinha contato com programação e lógica antes do curso. Hoje trabalho principalmente com Python e JavaScript, e venho ganhando experiência prática construindo projetos próprios.</p>
-        <p>Ainda estou no começo da carreira profissional, mas gosto de entender o problema antes de escrever código, entregar o que combinamos e manter o projeto organizado para que seja fácil de manter. Tenho interesse especial em desenvolvimento web, automações, APIs e na criação de sistemas.</p>
+        <div class="prose">
+          <p>Sou estudante de Técnico em Desenvolvimento de Sistemas e já tinha contato com programação e lógica antes do curso. Hoje trabalho principalmente com Python e JavaScript, e venho ganhando experiência prática construindo projetos próprios.</p>
+          <p>Ainda estou no começo da carreira profissional, mas gosto de entender o problema antes de escrever código, entregar o que combinamos e manter o projeto organizado para que seja fácil de manter. Tenho interesse especial em desenvolvimento web, automações, APIs e na criação de sistemas.</p>
+        </div>
       </div>
     </section>
 
-    <!-- TECNOLOGIAS: lista em js/script.js -->
+    <!-- TECNOLOGIAS -->
     <section id="tecnologias" class="section" aria-labelledby="t-tec">
-      <div class="container">
-        <h2 id="t-tec">Tecnologias com que trabalho</h2>
-        <ul id="tech-list" class="chips"></ul>
+      <div class="container split">
+        <h2 id="t-tec">Tecnologias</h2>
+        <ul class="chips">
+          <li>Python</li><li>JavaScript</li><li>HTML</li><li>CSS</li><li>SQL</li><li>Java</li><li>Git</li><li>GitHub</li>
+        </ul>
       </div>
     </section>
 
     <!-- COMO POSSO AJUDAR -->
     <section id="ajuda" class="section" aria-labelledby="t-ajuda">
-      <div class="container">
+      <div class="container split">
         <h2 id="t-ajuda">Como posso ajudar</h2>
-        <dl class="services">
-          <div class="service reveal">
-            <dt>Páginas e sites</dt>
-            <dd>Landing pages e sites institucionais simples, responsivos e organizados.</dd>
+        <div>
+          <dl class="services">
+            <div class="service"><dt>Páginas e sites</dt><dd>Landing pages e sites institucionais simples, responsivos e organizados.</dd></div>
+            <div class="service"><dt>Pequenas aplicações web</dt><dd>Ferramentas e sistemas sob medida para uma necessidade específica.</dd></div>
+            <div class="service"><dt>Automações</dt><dd>Scripts em Python para tarefas repetitivas, como tratamento de planilhas e arquivos.</dd></div>
+            <div class="service"><dt>APIs</dt><dd>Criação e integração de APIs para conectar sistemas e dados.</dd></div>
+            <div class="service"><dt>Correções e novas funcionalidades</dt><dd>Ajustes, bugs e melhorias em projetos que já existem.</dd></div>
+          </dl>
+          <p class="note">Trabalho com projetos de escopo claro. Primeiro entendo a sua necessidade; depois avaliamos o que consigo entregar, o prazo e o valor antes de começar.</p>
+          <div class="work-process" aria-labelledby="t-processo">
+            <h3 id="t-processo">Como funciona</h3>
+            <ol>
+              <li><strong><span class="step">1</span>Você conta a ideia</strong><span>Me explique o problema, quem vai usar a solução e se existe uma data importante.</span></li>
+              <li><strong><span class="step">2</span>Combinamos a entrega</strong><span>Definimos as funcionalidades, o prazo e o orçamento para você saber o que esperar.</span></li>
+              <li><strong><span class="step">3</span>Construímos e revisamos</strong><span>Apresento o trabalho para revisão e alinhamos os ajustes dentro do que foi combinado.</span></li>
+            </ol>
           </div>
-          <div class="service reveal">
-            <dt>Pequenas aplicações web</dt>
-            <dd>Ferramentas e sistemas sob medida para uma necessidade específica.</dd>
-          </div>
-          <div class="service reveal">
-            <dt>Automações</dt>
-            <dd>Scripts em Python para tarefas repetitivas, como tratamento de planilhas e arquivos.</dd>
-          </div>
-          <div class="service reveal">
-            <dt>APIs</dt>
-            <dd>Criação e integração de APIs para conectar sistemas e dados.</dd>
-          </div>
-          <div class="service reveal">
-            <dt>Correções e novas funcionalidades</dt>
-            <dd>Ajustes, bugs e melhorias em projetos que já existem.</dd>
-          </div>
-        </dl>
-        <p class="note">Trabalho com projetos de escopo claro. Primeiro entendo a sua necessidade; depois avaliamos o que consigo entregar, o prazo e o valor antes de começar.</p>
-        <div class="work-process" aria-labelledby="t-processo">
-          <h3 id="t-processo">Como funciona</h3>
-          <ol>
-            <li><strong>1. Você conta a ideia</strong><span>Me explique o problema, quem vai usar a solução e se existe uma data importante.</span></li>
-            <li><strong>2. Combinamos a entrega</strong><span>Definimos as funcionalidades, o prazo e o orçamento para você saber o que esperar.</span></li>
-            <li><strong>3. Construímos e revisamos</strong><span>Apresento o trabalho para revisão e alinhamos os ajustes dentro do que foi combinado.</span></li>
-          </ol>
         </div>
       </div>
     </section>
 
     <!-- CONTATO -->
     <section id="contato" class="section" aria-labelledby="t-contato">
-      <div class="container">
-        <h2 id="t-contato">Contato</h2>
-        <p class="section-lead">Vamos conversar sobre o que você precisa. Envie uma breve descrição da ideia, o que já existe e o prazo desejado, se houver. A partir disso, avaliamos o escopo e o orçamento.</p>
+      <div class="container split">
+        <div>
+          <h2 id="t-contato">Contato</h2>
+          <p class="section-lead">Envie uma breve descrição da ideia, o que já existe e o prazo desejado, se houver. A partir disso, avaliamos o escopo e o orçamento.</p>
+        </div>
         <ul class="contact-list">
           <li><span>WhatsApp</span> <a href="https://wa.me/5521986996374" target="_blank" rel="noopener noreferrer" aria-label="Conversar pelo WhatsApp: +55 (21) 98699-6374">+55 (21) 98699-6374</a></li>
           <li><span>E-mail</span> <a href="mailto:ebezerrarampini1@gmail.com">ebezerrarampini1@gmail.com</a></li>
@@ -141,11 +179,12 @@
   </main>
 
   <footer class="site-footer">
-    <div class="container">
+    <div class="container footer-inner">
       <p>&copy; <span id="year">2026</span> Rampini</p>
+      <a href="https://github.com/fidamaa" target="_blank" rel="noopener noreferrer">GitHub</a>
     </div>
   </footer>
 
-  <script src="js/script.js?v=5"></script>
+  <script src="js/script.js?v=6"></script>
 </body>
 </html>
